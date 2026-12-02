@@ -21,6 +21,12 @@
     "noFallthroughCasesInSwitch": true
   },
   "include": [
+<<<<<<< HEAD
     "src"
   ]
+=======
+  "src",
+  "standalone_modules/**/*.ts"
+]
+>>>>>>> 68cefc1b06af2e6809becc9699f05019c0eba123
 }
